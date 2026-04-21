@@ -1,0 +1,194 @@
+* {
+    margin: 0;
+}
+
+#numback {
+    background-color: rgb(17, 17, 17);
+}
+
+.numbers {
+    color: white;
+    text-align: center;
+    margin: .5%;
+    text-transform: uppercase;
+    letter-spacing: 4rem;
+    font-weight: 900;
+    font-size: 2rem;
+}
+
+.colorBlock {
+    height: 30px;
+    width: 500px;
+    margin-left: 32%;
+    background-color: rgb(22, 222, 179);
+}
+
+
+
+#calcback {
+    background-color: lightskyblue;
+}
+
+.calc {
+    margin: auto;
+    width: 30%;
+    background-color: rgba(22, 30, 107, 0.774);
+    padding: 1%;
+    font-size: 1.5rem;
+    border-radius: 20px;
+}
+
+#res {
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 2%;
+    padding: 1.5%;
+    font-size: 3rem;
+    font-weight: 900;
+    text-align: right;
+    background-color: rgb(221, 221, 221);
+    border-radius: 10px;
+    height: 60px;
+}
+
+.buttons div {
+    display: inline-block;
+    margin-left: 8%;
+    margin-top: 6%;
+    padding: 2%;
+    font-size: 3rem;
+    font-weight: 900;
+    width: 50px;
+    text-align: center;
+    border-radius: 10px;
+
+}
+
+.op {
+    background-color: rgb(255, 191, 0);
+}
+
+.num {
+    background-color: rgb(109, 148, 219);
+
+}
+
+#c {
+    background-color: rgb(209, 38, 38);
+    color: white;
+}
+
+#equal {
+    background-color: rgb(12, 219, 136);
+    width: 30%;
+    color: white;
+}
+
+
+
+
+#reqinf {
+    color: red;
+    font-size: 17px;
+    text-indent: 0.5rem;
+}
+
+#formback {
+    background-color: rgb(154, 154, 154);
+}
+
+#formst {
+    width: 50%;
+    margin: auto;
+    background-color: rgb(244, 244, 244);
+    border-radius: 10px;
+}
+
+#formst h1 {
+    color: rgb(240, 240, 240);
+    background-color: red;
+    text-indent: 1rem;
+    height: 60px;
+    border-radius: 10px 10px 0px 0px;
+}
+
+#tit {
+    font-size: 2rem;
+    text-indent: 0.5rem;
+}
+
+.sec h3 {
+    background-color: rgb(161, 161, 161);
+    text-align: left;
+    text-indent: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.sec {
+    margin-left: 20px;
+    margin-right: 20px;
+    background-color: rgb(224, 224, 224);
+}
+
+.formAllign {
+    width: fit-content;
+    margin-left: 28%;
+    text-align: right;
+    padding-bottom: 4%;
+}
+
+input,
+textarea {
+    width: 200px;
+}
+
+select {
+    width: 205px;
+}
+
+input[type="file"] {
+    width: 300px;
+    box-shadow: rgb(84, 84, 84) 0 0 10px;
+    border-radius: 5px;
+    padding: 3px;
+}
+
+.radio {
+    border-width: 1px;
+    border-style: solid;
+    text-align: left;
+    padding: 10px;
+    margin-bottom: 15px;
+    box-shadow: rgb(69, 69, 69) 0 0 10px;
+    background-color: rgb(243, 243, 243);
+    border-radius: 10px;
+}
+
+.radio input[type="radio"] {
+    width: auto;
+    margin-right: 8px;
+    margin-left: 10px;
+}
+
+.submits {
+    text-align: center;
+
+}
+
+.submits button {
+    background-color: rgb(228, 3, 3);
+    color: rgba(255, 255, 255, 0.896);
+    border: 0px;
+    border-radius: 5px;
+    padding: 5px;
+    width: 80px;
+    height: 25px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    margin-left: 30px;
+}
+
+.submits button:hover {
+    background-color: rgb(195, 5, 5)
+}

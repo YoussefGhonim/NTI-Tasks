@@ -1,0 +1,365 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.d-flex {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.justify {
+    justify-content: space-between;
+    align-items: start;
+}
+
+.justifyCenter {
+    justify-content: center;
+}
+
+.sec1 {
+    padding: 20px;
+}
+
+.inline {
+    display: inline-block;
+}
+
+.w25 {
+    width: 24%;
+}
+
+.w50 {
+    width: 49%;
+}
+
+.navItems {
+    text-align: center;
+}
+
+.container h2 {
+    text-align: center;
+    /* color: white; */
+    font-size: 35px;
+}
+
+.navItems a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    margin: 0 60px;
+    font-weight: 600;
+}
+
+.navButtons {
+    text-align: right;
+}
+
+.navButtons button {
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.green {
+    background-color: #2DA884;
+    color: white;
+}
+
+.white {
+    background-color: white;
+    color: #2DA884;
+    border: 1px solid #2DA884;
+}
+
+.greenText {
+    color: #2DA884;
+}
+
+.whiteText {
+    color: white;
+}
+
+.thebutton {
+    border: 0px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 20px;
+}
+
+.homeButtons {
+    font-size: 20px;
+    padding: 2% 2.5%;
+    border-radius: 50px;
+}
+
+.sec1 {
+    background-image: url(../Images/Home.png);
+    /* background-size: cover; */
+
+    color: white;
+}
+
+.titleDiv {
+    margin: auto;
+    text-align: center;
+}
+
+.centerText {
+    text-align: center;
+}
+
+#title {
+    font-size: 100px;
+    margin-top: 100px;
+    text-align: center;
+}
+
+.story {
+    background-color: white;
+    color: black;
+    text-align: center;
+    width: 70%;
+    margin: auto;
+    margin-top: 60px;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.storyCard {
+    width: 23%;
+    display: inline-block;
+    text-align: center;
+    border-right: 1px black solid;
+}
+
+.storyCard:last-child {
+    border-right: none;
+}
+
+.storyCard h2 {
+    font-size: 50px;
+}
+
+.sec2 {
+    padding: 50px 10px;
+}
+
+#sec2Title {
+    font-size: 70px;
+    width: 120%;
+}
+
+.sec2Title {
+    padding: 30px;
+}
+
+.ourCard {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 20px;
+    padding: 20px;
+    margin: 40px;
+    height: 250px;
+}
+
+.ourCard h3 {
+    font-size: 35px;
+}
+
+.ourImage {
+    vertical-align: top;
+    width: 40%;
+}
+
+.ourImage img {
+    width: 100%;
+    border-radius: 20px;
+
+}
+
+.choose {
+    /* text-align: center; */
+    padding-left: 10%;
+}
+
+.choose p {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.choose h2 {
+    font-size: 50px;
+    text-align: center;
+}
+
+.choose ul {
+    list-style: none;
+    margin-top: 30px;
+}
+
+.choose ul li {
+    font-size: 30px;
+    margin-bottom: 40px;
+    font-weight: 600;
+}
+
+
+.serviceTitle {
+    padding-left: 5%;
+    width: 40%;
+}
+
+.serviceTitle h2 {
+    font-size: 55px;
+    padding-bottom: 20px;
+}
+
+.serviceCard {
+    /* background-color: #2DA884; */
+    width: 30%;
+    /* color: white; */
+    padding: 30px;
+    line-height: 1.5rem;
+    border-radius: 10px;
+    margin: auto;
+    margin-bottom: 50px;
+    box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.1);
+}
+
+.serviceCard h3 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+.serviceCardConatiner {
+    display: flex;
+    flex-wrap: wrap;
+    width: 85%;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.planCardContainer {
+    margin: auto;
+    width: 85%;
+}
+
+.planCard {
+    width: 30%;
+    border-radius: 10px;
+    margin-bottom: 50px;
+    box-shadow: 0px 0px 50px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    margin: 20px;
+}
+
+.heading {
+    text-align: center;
+    width: 50%;
+    margin: auto;
+}
+
+.heading h2 {
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+
+.planTitle {
+    font-size: 20px;
+    font-weight: 700;
+    padding: 20px;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 15px 15px 0 0;
+
+}
+
+.planTitle p {
+    color: #2DA884;
+    background-color: white;
+    font-size: 20px;
+    padding: 3% 4%;
+    border-radius: 40px;
+}
+
+.planPrice {
+    font-size: 50px;
+    color: #2DA884;
+    font-weight: 700;
+    text-align: center;
+    padding: 10%;
+    border-bottom: 1px solid #2DA884;
+}
+
+.planPrice p {
+    font-size: 15px;
+}
+
+.planBenifits {
+    padding: 20px;
+    color: #2DA884;
+}
+
+.planBenifits ul {
+    list-style: none;
+}
+
+.planBenifits ul li {
+    font-size: 20px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    padding: 2%;
+
+}
+
+.planCard hr {
+    border: 0.5px solid #2DA884;
+}
+
+.planPurchase {
+    text-align: center;
+    padding: 20px;
+}
+
+.planPurchase button {
+    font-size: 30px;
+    width: 90%;
+    padding: 25px;
+    border-radius: 50px;
+}
+
+.galleryContainer {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin: auto;
+    padding: 3%;
+}
+
+.galleryCard {
+    width: 100%;
+    margin: 1.5%;
+}
+
+.galleryCard img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.galleryCardContainer {
+    width: 40%;
+    margin: 1.5%;
+}
+
+.galleryCardContainer img {
+    width: 100%;
+    border-radius: 10px;
+}

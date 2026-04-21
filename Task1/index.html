@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Css/style.css">
+</head>
+
+<body>
+
+    <div id="numback">
+        <br><br><br><br><br>
+        <p class="numbers">Ten</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Nine</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Eight</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Seven</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Six</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Five</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Four</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Three</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">Two</p>
+        <div class="colorBlock"></div>
+        <p class="numbers">One</p>
+        <br><br><br><br><br><br><br>
+
+
+    </div>
+
+    <br><br>
+
+    <div id="calcback">
+        <br><br><br><br><br>
+        <div class="calc">
+            <div id="res">8.3 + 1.7</div>
+            <div class="buttons">
+                <div class="op">+</div>
+                <div class="op">-</div>
+                <div class="op">x</div>
+                <div class="op">/</div>
+                <br>
+
+                <div class="num">7</div>
+                <div class="num">8</div>
+                <div class="num">9</div>
+                <div class="num">4</div>
+                <br>
+                <div class="num">5</div>
+                <div class="num">6</div>
+                <div class="num">1</div>
+                <div class="num">2</div>
+                <br>
+                <div class="num">3</div>
+                <div class="num">0</div>
+                <div class="num">.</div>
+                <div id="c">C</div>
+                <br>
+                <div id="equal">=</div>
+            </div>
+        </div>
+        <br><br><br><br><br><br><br>
+    </div>
+
+    <br><br>
+
+
+    <div id="formback">
+        <br><br>
+        <div id="formst">
+            <h1>Job Search<sub>.com</sub></h1>
+
+            <h2 id="tit">Create Your Account</h2>
+            <br>
+            <p id="reqinf">* Required information</p>
+            <br>
+            <form action="">
+
+                <div class="sec">
+                    <h3 class="title">Basic Information</h3>
+                    <div class="formAllign">
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email">
+                        <br><br>
+
+                        <label for="pass">Password</label>
+                        <input type="password" id="pass">
+                        <br><br>
+
+                        <label for="passcheck">Retype Password</label>
+                        <input type="password" id="passcheck">
+                        <br><br>
+
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname">
+                        <br><br>
+
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname">
+                        <br><br>
+
+                        <label for="phone">Phone Number</label>
+                        <input type="text" id="phone" placeholder="999-999-9999">
+                        <br><br>
+
+                        <label for="address">Adress</label>
+                        <input type="text" id="address">
+                        <br><br>
+
+                        <label for="city">City</label>
+                        <input type="text" id="city">
+                        <br><br>
+
+                        <label for="province">Province</label>
+                        <select name="province" id="province">
+                            <option value="">option 1</option>
+                            <option value="">option 2</option>
+                            <option value="">option 3</option>
+                        </select>
+                        <br><br>
+
+                        <label for="country">Country</label>
+                        <input type="text" id="country">
+                    </div>
+
+                </div>
+
+                <div class="sec">
+
+                    <h3 class="title">Education</h3>
+
+                    <div class="formAllign">
+
+                        <label for="school">School</label>
+                        <input type="text" id="school">
+                        <br><br>
+
+                        <label for="program">Program</label>
+                        <input type="text" id="program">
+                        <br><br>
+
+                        <label for="educationLevel">Education Level</label>
+                        <select name="educationLevel" id="educationLevel">
+                            <option value="" disabled selected>-select-</option>
+                            <option value="">Level 1</option>
+                            <option value="">Level 2</option>
+                            <option value="">Level 3</option>
+                            <option value="">Level 4</option>
+                        </select>
+                        <br><br>
+
+                        <div class="radio">
+                            <label for="educationStatus">Education Status</label>
+                            <br>
+                            <input type="radio" id="graduated" name="graduation">
+                            <label for="graduated">Graduated</label>
+                            <br>
+
+                            <input type="radio" id="enrolled" name="graduation">
+                            <label for="enrolled">Current Enrolled</label>
+                            <br>
+
+                            <input type="radio" id="didNotGraduate" name="graduation">
+                            <label for="didNotGraduate">Did Not Graduate</label>
+                            <br><br>
+                        </div>
+
+                        <label for="graduationDate">Graduation Date</label>
+                        <input type="date" id="graduationDate">
+                    </div>
+                </div>
+
+                <div class="sec">
+
+                    <h3>Work Experience</h3>
+
+                    <div class="formAllign">
+
+                        <label for="employer">Employer:</label>
+                        <input type="text" id="employer">
+                        <br><br>
+
+                        <label for="jobTitle">Job Title:</label>
+                        <input type="text" id="jobTitle">
+                        <br><br>
+
+                        <label for="jobDuty">Job Duty:</label>
+                        <textarea name="jobDuty" id="jobDuty"></textarea>
+                        <br><br>
+
+                        <label for="workedYear">Worked Year:</label>
+                        <input type="number" id="workedYear">
+                    </div>
+                </div>
+
+                <div class="sec">
+                    <h3>Attachements</h3>
+                    <div class="formAllign">
+                        <br>
+                        <label for="attachments">Attachements:</label>
+                        <input type="file" multiple>
+                    </div>
+                </div>
+                <br>
+                <div class="submits">
+                    <button type="reset">Reset</button>
+                    <button type="submit">Apply</button>
+                </div>
+            </form>
+
+            <br><br>
+        </div>
+        <br><br><br><br><br><br><br>
+
+
+</body>
+
+</html>
